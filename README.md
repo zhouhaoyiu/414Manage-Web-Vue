@@ -6,25 +6,26 @@
 
 ``` bash
 # install dependencies
-npm install
+pnpm install --frozen-lockfile
 
-# serve with hot reload at localhost:8080
-npm run dev
+# serve with hot reload at localhost:8082
+pnpm dev
 
 # build for production with minification
-npm run build
-
-# build for production and view the bundle analyzer report
-npm run build --report
+pnpm build
 
 # run unit tests
-npm run unit
+pnpm unit
 
 # run e2e tests
-npm run e2e
+pnpm e2e
 
 # run all tests
-npm test
+pnpm test
 ```
 
 For a detailed explanation on how things work, check out the [guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
+
+## Browser checks
+
+Run `pnpm test:e2e` with Chrome installed, or run `pnpm exec playwright install chromium` first. The check renders the production bundle offline. It does not require a live API or submit credentials. The original starter fixtures under `test` or `tests` refer to the default Vue welcome page and are retained for reference.

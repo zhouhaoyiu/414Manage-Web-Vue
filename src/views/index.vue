@@ -13,6 +13,7 @@ import TopBar from '../components/TopBar'
 import picture from '@/assets/bk.jpg'
 
 export default {
+  name: 'IndexView',
   data: function () {
     return {
       token: sessionStorage.getItem('token'),

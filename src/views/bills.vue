@@ -127,6 +127,7 @@
 <script>
 const echarts = require('echarts')
 export default {
+  name: 'BillsView',
   data() {
     return {
       trueData: [],

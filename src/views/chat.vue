@@ -17,7 +17,7 @@
 <script>
 const ws = new WebSocket('ws:/localhost:8000')
 export default {
-  name: 'chat',
+  name: 'ChatView',
   data () {
     return {
       msg: '',

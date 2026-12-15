@@ -100,6 +100,7 @@
 
 import memberIntro from '../../components/memberIntro'
 export default {
+  name: 'IntroductionView',
   data() {
     return {
       selectBtn: 5,
