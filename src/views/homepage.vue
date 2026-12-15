@@ -15,8 +15,8 @@
 <script>
 // 引入video样式
 import 'video.js/dist/video-js.css'
-import 'vue-video-player/src/custom-theme.css'
 export default {
+  name: 'HomepageView',
   data() {
     return {
 

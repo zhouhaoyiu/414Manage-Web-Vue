@@ -24,14 +24,11 @@
 </template>
 
 <script>
-import Canvas from '../views/canvas-nest.min.js'
+import '../views/canvas-nest.min.js'
 export default {
   name: 'memberIntro',
   props: {
     trueName: String
-  },
-  components: {
-    Canvas
   },
   computed: {
     Info() {

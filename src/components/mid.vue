@@ -23,7 +23,7 @@
 
 <script>
 export default {
-  name: 'mid',
+  name: 'MidView',
   data () {
     return {
       title: 1,

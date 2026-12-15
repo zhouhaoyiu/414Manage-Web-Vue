@@ -21,6 +21,7 @@
 <script>
 import mid from '../components/mid'
 export default {
+  name: 'BillView',
   data () {
     return {
       dataList: [{
